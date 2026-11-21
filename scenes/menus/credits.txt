@@ -1,0 +1,61 @@
+
+
+
+
+
+
+
+
+
+
+Trijam 399 - Who is the Killer?
+===========================
+
+
+CREATED BY
+Blade Barringer & James Firak-Winters
+
+DESIGN & ARCHITECTURE
+Blade Barringer
+
+ENGINE
+Godot Engine v4.7
+https://godotengine.org
+
+PROGRAMMING
+Blade Barringer
+
+MUSIC
+James Firak-Winters
+
+ART
+< Asset Pack Creater Here >
+
+SOUND
+< Sound Sources Here >
+
+GAME JAM TEMPLATE
+James Nye
+
+Thank you for playing!
+Press ESC to Return
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+ 

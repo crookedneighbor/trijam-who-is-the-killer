@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://crtu4nlklqaj"]
+
+[ext_resource type="Script" uid="uid://erlcdl8rneis" path="res://autoloads/audio_manager.gd" id="1_alnp1"]
+[ext_resource type="AudioStream" uid="uid://b7xdg2l0ks2u4" path="res://assets/audio/Confirm.wav" id="2_xdfsh"]
+[ext_resource type="AudioStream" uid="uid://d2ptxfbfhs35f" path="res://assets/audio/Hover.wav" id="3_nb6j2"]
+[ext_resource type="AudioStream" uid="uid://8knmski8en7a" path="res://assets/audio/Denied.wav" id="4_nb6j2"]
+
+[node name="AudioManager" type="Node" unique_id=905528454]
+script = ExtResource("1_alnp1")
+ui_click = ExtResource("2_xdfsh")
+ui_hover = ExtResource("3_nb6j2")
+ui_error = ExtResource("4_nb6j2")

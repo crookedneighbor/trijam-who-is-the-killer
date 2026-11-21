@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://gdoyawhf04kc"]
+
+[ext_resource type="Script" uid="uid://c6rghh3g6kxqi" path="res://scenes/menus/credits.gd" id="1_iiqlc"]
+[ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="2_b2mra"]
+[ext_resource type="Script" uid="uid://b1wy1j0imbhdh" path="res://systems/ui/ui_button.gd" id="3_b2mra"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iiqlc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cu0al"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.12941177, 0.14901961, 0.19215687, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.48570347, 0.48570353, 0.4857033, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iiqlc"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.11148109, 0.090911604, 0.2769406, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b2mra"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.20784314, 0.1764706, 0.46666667, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yrcfj"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.08235294, 0.09411765, 0.12156863, 0.6)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44wmd"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.20784314, 0.1764706, 0.46666667, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Credits" type="Control" unique_id=874950457]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iiqlc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1866693363]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1891438987]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 40.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1995901756]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="TopSpacer" type="Control" parent="ScrollContainer/VBoxContainer" unique_id=2018809099]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+
+[node name="Credits" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=73952290]
+layout_mode = 2
+text = "Loading Credits..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Bottom Spacer" type="Control" parent="ScrollContainer/VBoxContainer" unique_id=2080614468]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=177749427]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -92.5
+offset_top = -57.0
+offset_right = 92.5
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("2_b2mra")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_iiqlc")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1975021111]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1926366439]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 2
+
+[node name="BackButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=682669658]
+layout_mode = 2
+size_flags_vertical = 8
+offset_transform_enabled = true
+theme_override_styles/normal = SubResource("StyleBoxFlat_cu0al")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_iiqlc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_b2mra")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yrcfj")
+theme_override_styles/focus = SubResource("StyleBoxFlat_44wmd")
+text = "Back to Main Menu"
+script = ExtResource("3_b2mra")
+metadata/_custom_type_script = "uid://b1wy1j0imbhdh"
