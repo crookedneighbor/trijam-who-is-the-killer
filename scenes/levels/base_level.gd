@@ -1,15 +1,13 @@
-extends Node2D
+class_name Level extends Node2D
 
-@export var menu_music : AudioStream
-
-@onready var test_kill_button: Button = $ColorRect/TestKillButton
+@export var music : AudioStream
 
 func _ready() -> void:
-	test_kill_button.pressed.connect (game_over)
+	print('called base level ready')
 	SceneManager._update_current_scene_path()
 	
-	if menu_music:
-		AudioManager.play_music(menu_music)
+	if music:
+		AudioManager.play_music(music)
 
 func game_over() -> void:
 	AudioManager.play_ui("error")

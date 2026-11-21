@@ -29,7 +29,7 @@ func _ready() -> void:
 		AudioManager.play_music(menu_music)
 		
 func _on_play_pressed() -> void:
-	SceneManager.fade_scene("res://scenes/levels/playground.tscn")
+	SceneManager.fade_scene("res://scenes/levels/intro/intro.tscn")
 
 func _on_how_to_play_pressed() -> void:
 	SceneManager.fade_scene("res://scenes/menus/how_to_play.tscn")

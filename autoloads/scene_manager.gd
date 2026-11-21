@@ -13,7 +13,7 @@ var _is_transitioning: bool = false
 var _current_scene_path: String = ""
 
 # Set a default start quick reload scene
-var _last_gameplay_scene_path: String = "res://scenes/levels/playground.tscn" 
+var _last_gameplay_scene_path: String = "res://scenes/levels/intro/intro.tscn" 
 var _resolution : Vector2
 
 func _ready() -> void:
@@ -40,7 +40,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			reload_current_scene()
 
 ## Call fade_scene with new scene resource name and Vector2.Direction for directional wipes or Vector2.ZERO for standard fade in/out.
-func fade_scene(new_scene:String = "res://scenes/levels/playground.tscn",direction:Vector2=Vector2.ZERO) -> void:
+func fade_scene(new_scene:String = "res://scenes/levels/intro/intro.tscn",direction:Vector2=Vector2.ZERO) -> void:
 	match direction:
 		Vector2.ZERO:_fade_out(new_scene)
 		Vector2.UP:_fade_dir(new_scene,_resolution.y*2,-_resolution.y*2,"offset_transform_position:y")
@@ -48,7 +48,7 @@ func fade_scene(new_scene:String = "res://scenes/levels/playground.tscn",directi
 		Vector2.LEFT:_fade_dir(new_scene,_resolution.x*2,-_resolution.x*2,"offset_transform_position:x")
 		Vector2.RIGHT:_fade_dir(new_scene,-_resolution.x*2,_resolution.x*2,"offset_transform_position:x")
 	
-func _fade_out(new_scene:String = "res://scenes/levels/playground.tscn") -> void:
+func _fade_out(new_scene:String = "res://scenes/levels/intro/intro.tscn") -> void:
 	_is_transitioning=true
 	
 	# Fade to Black
@@ -139,6 +139,6 @@ func reload_current_scene() -> void:
 func reload_last_gameplay_scene() -> void:
 	var target : String = _last_gameplay_scene_path
 	if target.is_empty() or not _is_gameplay_scene(target):
-		target = "res://scenes/levels/playground.tscn"
+		target = "res://scenes/levels/intro/intro.tscn"
 	EventManager.level_restarted.emit()
 	fade_scene(target)
