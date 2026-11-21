@@ -31,8 +31,15 @@ James Firak-Winters
 ART
 < Asset Pack Creater Here >
 
-SOUND
-< Sound Sources Here >
+UI SOUNDS
+ESM_MG3_fx_button_confirm_simple_menu_text_01.wav
+from Mobile Game 3 by Epic Stock Media
+
+MO_FN_foley_ui_select_sfx.wav
+from Field Notes, a Holly Waxwing moment by Moment
+
+MO_GXM_percussion_logdrum_low.wav
+from CONFIGURATION, a GRRL x Made of Oak moment by Moment
 
 GAME JAM TEMPLATE
 James Nye
