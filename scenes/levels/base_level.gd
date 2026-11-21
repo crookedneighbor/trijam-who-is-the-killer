@@ -3,7 +3,6 @@ class_name Level extends Node2D
 @export var music : AudioStream
 
 func _ready() -> void:
-	print('called base level ready')
 	SceneManager._update_current_scene_path()
 	
 	if music:

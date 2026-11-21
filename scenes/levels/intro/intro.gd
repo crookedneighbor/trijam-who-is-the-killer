@@ -1,8 +1,10 @@
 extends Level
 
-@onready var game_over_button: Button = $CanvasLayer/GameOverButton
+@onready var button: Button = $CanvasLayer/Button
 
 func _ready() -> void:
 	super()
-	print('hey')
-	game_over_button.pressed.connect(game_over)
+	button.pressed.connect(_go_to_sketch_scene)
+
+func _go_to_sketch_scene() -> void:
+	SceneManager.fade_scene("res://scenes/levels/sketch_time/sketch_time.tscn", Vector2.UP)
