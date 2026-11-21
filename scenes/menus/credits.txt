@@ -41,8 +41,8 @@ from Field Notes, a Holly Waxwing moment by Moment
 MO_GXM_percussion_logdrum_low.wav
 from CONFIGURATION, a GRRL x Made of Oak moment by Moment
 
-GAME JAM TEMPLATE
-James Nye
+PLUGINS & TEMPLATES
+Godot Game Jam Starter Kit by NyeDigitalGames / James Nye
 
 Thank you for playing!
 Press ESC to Return
