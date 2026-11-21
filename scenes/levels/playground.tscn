@@ -2,11 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://bs23jkjc0mkkl" path="res://scenes/menus/pause_menu.tscn" id="1_62it3"]
 [ext_resource type="Script" uid="uid://m6lwq48ew5h6" path="res://scenes/levels/playground.gd" id="1_n6048"]
-[ext_resource type="AudioStream" uid="uid://bct7gyscidewa" path="res://assets/audio/mfcc-game-game-music-603130.mp3" id="2_o8weq"]
 
 [node name="Playground" type="Node2D" unique_id=306034527]
 script = ExtResource("1_n6048")
-menu_music = ExtResource("2_o8weq")
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=27874213]
 layer = 100
