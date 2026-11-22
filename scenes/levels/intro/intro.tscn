@@ -1,24 +1,48 @@
 [gd_scene format=3 uid="uid://b7jbvnvkibgl"]
 
 [ext_resource type="Script" uid="uid://bo0n6ff16425k" path="res://scenes/levels/intro/intro.gd" id="1_yn4gp"]
+[ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="2_32kj4"]
 
 [node name="Intro" type="Node2D" unique_id=968788011]
 script = ExtResource("1_yn4gp")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1402077994]
 
-[node name="Button" type="Button" parent="CanvasLayer" unique_id=1640084571]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -77.0
-offset_top = -15.5
-offset_right = 77.0
-offset_bottom = 15.5
+[node name="Description" type="RichTextLabel" parent="CanvasLayer" unique_id=381936071]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 36
+text = "Welcome! You must be
+the Forensic Sketch Artist
+We have a lineup of suspects
+in the next room
+BUT BEFORE WE MEET THEM
+We need you to help us
+composite a sketch
+From an eyewitness account
+that I will read to you
+
+Got your sketchpad ready?
+Okay, here we go"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1640084571]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -77.5
+offset_top = -96.0
+offset_right = 77.5
+offset_bottom = -65.0
+grow_horizontal = 2
+grow_vertical = 0
 size_flags_horizontal = 4
 size_flags_vertical = 4
-text = "Go to Sketch Scene"
+theme = ExtResource("2_32kj4")
+text = "Start Sketching"
