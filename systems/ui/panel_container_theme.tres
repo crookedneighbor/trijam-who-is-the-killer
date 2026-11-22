@@ -219,6 +219,7 @@ corner_radius_bottom_left = 8
 shadow_size = 12
 
 [resource]
+Button/font_sizes/font_size = 18
 Button/styles/disabled = SubResource("StyleBoxFlat_gk6o8")
 Button/styles/focus = SubResource("StyleBoxFlat_s5pdx")
 Button/styles/hover = SubResource("StyleBoxFlat_bys0f")
