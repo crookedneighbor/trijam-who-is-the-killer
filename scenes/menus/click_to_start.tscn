@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://kl7gr0d8tw74"]
 
 [ext_resource type="Script" uid="uid://dh1qmsc21ao6m" path="res://scenes/menus/click_to_start.gd" id="1_ul3dl"]
+[ext_resource type="FontFile" uid="uid://x0ht57u1a04e" path="res://assets/fonts/NotJamPlay19/Not Jam Play 23.ttf" id="2_c6fh6"]
 
 [node name="ClickToStart" type="Control" unique_id=1323304240]
 layout_mode = 3
@@ -33,11 +34,15 @@ layout_mode = 2
 
 [node name="GameTitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=292003356]
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-text = "Trijam 399 - Who is the Killer?"
+theme_override_fonts/font = ExtResource("2_c6fh6")
+theme_override_font_sizes/font_size = 79
+text = "Trijam 399
+Who is the Killer?
+"
 horizontal_alignment = 1
 
 [node name="Prompt" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1456006534]
 layout_mode = 2
+theme_override_font_sizes/font_size = 18
 text = "Click anywhere or press any key to start"
 horizontal_alignment = 1

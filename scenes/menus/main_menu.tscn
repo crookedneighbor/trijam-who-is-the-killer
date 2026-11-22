@@ -4,6 +4,7 @@
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="1_xqga4"]
 [ext_resource type="AudioStream" uid="uid://dfcvsys3dpxhp" path="res://assets/music/gamejam drawing tune.mp3" id="2_6bivr"]
 [ext_resource type="Script" uid="uid://b1wy1j0imbhdh" path="res://systems/ui/ui_button.gd" id="3_2o76q"]
+[ext_resource type="FontFile" uid="uid://x0ht57u1a04e" path="res://assets/fonts/NotJamPlay19/Not Jam Play 23.ttf" id="4_imvie"]
 
 [node name="MainMenu" type="Control" unique_id=874950457]
 layout_mode = 3
@@ -46,7 +47,8 @@ theme_override_constants/separation = 15
 
 [node name="GameTitle" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/Menu" unique_id=688245237]
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("4_imvie")
+theme_override_font_sizes/font_size = 46
 text = "Who is the Killer?"
 horizontal_alignment = 1
 
