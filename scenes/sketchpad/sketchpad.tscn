@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dyvloqhdegmfj"]
+
+[ext_resource type="Script" uid="uid://c4tq1it21o1gp" path="res://scenes/sketchpad/sketchpad.gd" id="1_5whhr"]
+
+[sub_resource type="Gradient" id="Gradient_5whhr"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_x5ryl"]
+gradient = SubResource("Gradient_5whhr")
+width = 467
+height = 660
+
+[node name="Sketchpad" type="Control" unique_id=512920140]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_5whhr")
+
+[node name="Canvas" type="Sprite2D" parent="." unique_id=19886681]
+z_index = -1
+texture = SubResource("GradientTexture2D_x5ryl")
+centered = false

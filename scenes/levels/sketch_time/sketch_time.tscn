@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b8n7oeohox6kx"]
 
 [ext_resource type="Script" uid="uid://clou8ik4vi2l0" path="res://scenes/levels/sketch_time/sketch_time.gd" id="1_3ksmy"]
+[ext_resource type="PackedScene" uid="uid://dyvloqhdegmfj" path="res://scenes/sketchpad/sketchpad.tscn" id="2_5khel"]
 
 [node name="SketchTime" type="Node2D" unique_id=968788011]
 script = ExtResource("1_3ksmy")
@@ -22,3 +23,13 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 text = "Go to Lineup"
+
+[node name="Sketchpad" parent="." unique_id=512920140 instance=ExtResource("2_5khel")]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 30.0
+offset_top = 32.0
+offset_right = 70.0
+offset_bottom = 72.0
+grow_vertical = 2
