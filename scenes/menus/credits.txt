@@ -31,6 +31,10 @@ James Firak-Winters
 ART
 < Asset Pack Creater Here >
 
+FONTS
+​Faithless 9​ by NotJam
+Play 19​ by NotJam
+
 UI SOUNDS
 ESM_MG3_fx_button_confirm_simple_menu_text_01.wav
 from Mobile Game 3 by Epic Stock Media
@@ -43,6 +47,9 @@ from CONFIGURATION, a GRRL x Made of Oak moment by Moment
 
 PLUGINS & TEMPLATES
 Godot Game Jam Starter Kit by NyeDigitalGames / James Nye
+
+TUTORIALS
+Annotation Tutorials (pt 1​, pt 2​) ​by Mina Pêcheux
 
 Thank you for playing!
 Press ESC to Return
