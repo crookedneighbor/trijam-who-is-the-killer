@@ -11,6 +11,7 @@ enum Tool { LINE, ERASER }
 
 var drawing: bool = false
 var current_tool: Tool
+var current_color: Color
 var current_element: Array
 var data: Dictionary = {
 	"lines": []
@@ -18,9 +19,13 @@ var data: Dictionary = {
 
 func _ready() -> void:
 	pick_tool("LINE")
+	pick_color(Color("#5C6274"))
 
 func pick_tool(tool_code: String) -> void:
 	current_tool = Tool.get(tool_code)
+
+func pick_color(color: Color) -> void:
+	current_color = color
 
 func _input(event: InputEvent) -> void:
 	var p := get_local_mouse_position()
@@ -50,7 +55,7 @@ func _input(event: InputEvent) -> void:
 			return
 		match current_tool:
 			Tool.LINE:
-				current_element = [p, p]
+				current_element = [p, p, current_color]
 				data.lines.append(current_element)
 			Tool.ERASER: _erase(p)
 	elif event is InputEventMouseMotion:
@@ -67,7 +72,7 @@ func _draw() -> void:
 	_clean()
 
 	for line in data.lines:
-		draw_line(line[0], line[1], Color.DARK_BLUE, stroke_width)
+		draw_line(line[0], line[1], current_color, stroke_width)
 
 func _erase(p: Vector2) -> void:
 	data.lines = data.lines.filter(func (line):
