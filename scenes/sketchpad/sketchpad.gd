@@ -35,6 +35,8 @@ func _input(event: InputEvent) -> void:
 		p.y = canvas_size.y
 
 	if event is InputEventMouseButton:
+		# TODO change so a pencil or eraser icon gets shown when using the tool
+		# https://youtu.be/u5NynoltvMw?si=fE-2UkrzB1Iy_17I&t=982
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			pick_tool("LINE")
 		elif event.button_index == MOUSE_BUTTON_RIGHT:
