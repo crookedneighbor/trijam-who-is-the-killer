@@ -5,12 +5,12 @@ class_name Sketchpad extends Control
 @onready var canvas: Sprite2D = $Canvas
 
 enum Tool { PENCIL, LINE, ERASER }
-var pencil_color: Color = Color("#5C6274")
+var pencil_color: Color = Color("#36454F")
 
 @export var stroke_width: float = 5.0
 @export var eraser_size: float = 5.0
 @export var include_portrait: bool = true
-@export var portrait_color: Color = pencil_color
+@export var portrait_color: Color = pencil_color.lightened(0.3)
 
 var drawing: bool = false
 var current_tool: Tool
