@@ -47,14 +47,15 @@ func export_data() -> String:
 		serializable += "["
 		var is_first_segment := true
 		for i in stroke.size() - 1:
+			var segment = stroke[i][0]
+
 			if is_first_segment:
 				is_first_segment = false
 			else:
 				serializable += ","
-
+			
 			serializable += "["
-			var segment = stroke[i][0]
-			serializable += "Vector2(" + str(segment.x) + "," + str(segment.y) +"),"
+			serializable += "Vector2(" + str(segment.x) + "," + str(segment.y) +")"
 			serializable += "]"
 		serializable += "]"
 	serializable += "]"
