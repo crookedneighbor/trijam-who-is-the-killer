@@ -1,3 +1,5 @@
+# based on https://www.youtube.com/watch?v=u5NynoltvMw
+# and https://www.youtube.com/watch?v=guv8VR0oosw
 extends Control
 
 @onready var canvas: Sprite2D = $Canvas
