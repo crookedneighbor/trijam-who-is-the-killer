@@ -3,6 +3,7 @@ extends Level
 @onready var sketchpad: Sketchpad = $Sketchpad
 @onready var export_button: Button = $CanvasLayer/VBoxContainer/ExportButton
 @onready var clear_button: Button = $CanvasLayer/VBoxContainer/ClearButton
+@onready var code_output: TextEdit = $CanvasLayer/VBoxContainer/CodeOutput
 
 func _ready() -> void:
 	super()
@@ -10,7 +11,8 @@ func _ready() -> void:
 	clear_button.pressed.connect(_on_clear)
 
 func _on_export() -> void:
-	DisplayServer.clipboard_set(JSON.stringify(sketchpad.export_data()))
+	code_output.text = ""
+	code_output.text = sketchpad.export_data()
 
 func _on_clear() -> void:
 	sketchpad.clear_data()

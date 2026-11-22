@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://6mt8q5648eg7"]
 
 [ext_resource type="Script" uid="uid://cfd0xe3ep3sdc" path="res://scenes/menus/sketch_playground/sketch_playground.gd" id="1_x2mb1"]
+[ext_resource type="AudioStream" uid="uid://dfcvsys3dpxhp" path="res://assets/music/gamejam drawing tune.mp3" id="2_vmpdk"]
 [ext_resource type="PackedScene" uid="uid://dyvloqhdegmfj" path="res://scenes/sketchpad/sketchpad.tscn" id="2_w5u48"]
 
 [node name="SketchPlayground" type="Node2D" unique_id=968788011]
 script = ExtResource("1_x2mb1")
+music = ExtResource("2_vmpdk")
 
 [node name="Sketchpad" parent="." unique_id=512920140 instance=ExtResource("2_w5u48")]
 anchors_preset = 4
@@ -38,3 +40,19 @@ text = "Export Data"
 [node name="ClearButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1639459435]
 layout_mode = 2
 text = "Clear Face"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/VBoxContainer" unique_id=1695554548]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=38388763]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Right Click + copy
+the box below"
+
+[node name="CodeOutput" type="TextEdit" parent="CanvasLayer/VBoxContainer" unique_id=712119388]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+placeholder_text = "Code Output Goes Here"
+editable = false
+wrap_mode = 1
