@@ -2,12 +2,12 @@ extends Control
 
 @onready var canvas: Sprite2D = $Canvas
 
-enum Tool { LINE }
+enum Tool { LINE, ERASER }
 
 @export var stroke_width: float = 5.0
+@export var eraser_size: float = 5.0
 
 var drawing: bool = false
-var can_draw: bool = true
 var current_tool: Tool
 var current_element: Array
 var data: Dictionary = {
@@ -34,25 +34,64 @@ func _input(event: InputEvent) -> void:
 	if p.y > canvas_size.y:
 		p.y = canvas_size.y
 
-	
-	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			pick_tool("LINE")
+		elif event.button_index == MOUSE_BUTTON_RIGHT:
+			pick_tool("ERASER")
+
 		drawing = event.pressed
 		
-		if not drawing or not can_draw:
+		if not drawing:
 			return
 		match current_tool:
 			Tool.LINE:
 				current_element = [p, p]
 				data.lines.append(current_element)
+			Tool.ERASER: _erase(p)
 	elif event is InputEventMouseMotion:
-		if not drawing or not can_draw:
+		if not drawing:
 			return
 		match current_tool:
 			Tool.LINE:
 				if current_element.is_empty(): return
 				current_element[1] = p
 				queue_redraw()
+			Tool.ERASER: _erase(p)
 
 func _draw() -> void:
+	_clean()
+
 	for line in data.lines:
 		draw_line(line[0], line[1], Color.DARK_BLUE, stroke_width)
+
+func _erase(p: Vector2) -> void:
+	data.lines = data.lines.filter(func (line):
+		var distance_to_line := _point_distance_to_segment(p, line[0], line[1])
+		return distance_to_line > eraser_size
+	)
+	queue_redraw()
+
+func _point_distance_to_segment(p: Vector2, a: Vector2, b: Vector2) -> float:
+	var ab := b - a
+	var bp := p -b
+	var ap := p - a
+	
+	var dot_ab_bp := ab.x * bp.x + ab.y * bp.y
+	var dot_ab_ap := ab.x * ap.x + ab.y * ap.y
+	if dot_ab_bp > 0:
+		var x := p.y - b.y
+		var y := p.x - b.x
+		return sqrt(x * x + y * y)
+
+	if dot_ab_ap < 0:
+		var x = p.y - a.y
+		var y = p.x - a.x
+		return sqrt(x * x + y * y)
+
+	var mod := sqrt(ab.x * ab.x + ab.y * ab.y)	
+	return absf(ab.x * ap.y - ab.y * ap.x) / mod
+
+func _clean() -> void:
+	data.lines = data.lines.filter(func (l):
+		return l == current_element or not l[0].is_equal_approx(l[1]))
