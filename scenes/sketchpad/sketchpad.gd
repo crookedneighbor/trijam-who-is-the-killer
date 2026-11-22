@@ -62,6 +62,13 @@ func export_data() -> String:
 
 	return serializable
 
+func clear_data() -> void:
+	data = {
+		"lines": [],
+		"strokes": []
+	}
+	queue_redraw()
+
 func _input(event: InputEvent) -> void:
 	var p := get_local_mouse_position()
 	var canvas_size = canvas.get_rect().size

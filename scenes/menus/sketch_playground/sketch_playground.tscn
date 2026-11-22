@@ -34,3 +34,7 @@ grow_vertical = 2
 [node name="ExportButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=190697167]
 layout_mode = 2
 text = "Export Data"
+
+[node name="ClearButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1639459435]
+layout_mode = 2
+text = "Clear Face"
