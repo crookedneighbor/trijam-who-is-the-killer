@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b57o4be4m6xy5"]
+
+[ext_resource type="Texture2D" uid="uid://ledtvm4v5xdq" path="res://assets/graphics/police.png" id="1_p3f02"]
+
+[node name="PoliceBackground" type="TextureRect" unique_id=162200401]
+modulate = Color(0.26666668, 0.26666668, 0.26666668, 0.78039217)
+z_index = -2
+offset_right = 1296.0
+offset_bottom = 729.0
+texture = ExtResource("1_p3f02")

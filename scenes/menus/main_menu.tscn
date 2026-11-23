@@ -4,6 +4,7 @@
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="1_xqga4"]
 [ext_resource type="AudioStream" uid="uid://dfcvsys3dpxhp" path="res://assets/music/gamejam drawing tune.mp3" id="2_6bivr"]
 [ext_resource type="Script" uid="uid://b1wy1j0imbhdh" path="res://systems/ui/ui_button.gd" id="3_2o76q"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="3_ng0o5"]
 [ext_resource type="FontFile" uid="uid://x0ht57u1a04e" path="res://assets/fonts/NotJamPlay19/Not Jam Play 23.ttf" id="4_imvie"]
 
 [node name="MainMenu" type="Control" unique_id=874950457]
@@ -16,14 +17,8 @@ grow_vertical = 2
 script = ExtResource("1_ovrgc")
 menu_music = ExtResource("2_6bivr")
 
-[node name="Background" type="ColorRect" parent="." unique_id=1866693363]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("3_ng0o5")]
+layout_mode = 0
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1122985132]
 layout_mode = 1

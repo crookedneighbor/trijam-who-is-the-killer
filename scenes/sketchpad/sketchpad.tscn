@@ -1,14 +1,8 @@
 [gd_scene format=3 uid="uid://dyvloqhdegmfj"]
 
 [ext_resource type="Script" uid="uid://c4tq1it21o1gp" path="res://scenes/sketchpad/sketchpad.gd" id="1_5whhr"]
-
-[sub_resource type="Gradient" id="Gradient_5whhr"]
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_x5ryl"]
-gradient = SubResource("Gradient_5whhr")
-width = 467
-height = 660
+[ext_resource type="Texture2D" uid="uid://bmqbfvny0wc0o" path="res://assets/graphics/paper.png" id="2_qm4wf"]
+[ext_resource type="Texture2D" uid="uid://8512ntno1fsg" path="res://assets/graphics/aged 1.png" id="3_0vvpj"]
 
 [node name="Sketchpad" type="Control" unique_id=512920140]
 custom_minimum_size = Vector2(467, 660)
@@ -22,10 +16,11 @@ kind = null
 
 [node name="Canvas" type="Sprite2D" parent="." unique_id=19886681]
 z_index = -1
-texture = SubResource("GradientTexture2D_x5ryl")
+texture = ExtResource("2_qm4wf")
 centered = false
 
 [node name="Skin" type="Polygon2D" parent="." unique_id=1039689256]
 visible = false
 z_index = -1
+texture = ExtResource("3_0vvpj")
 polygon = PackedVector2Array(1, 589, 0, 621, 468, 629, 461, 612, 450, 593, 428, 577, 399, 572, 360, 574, 321, 572, 305, 562, 298, 551, 297, 528, 319, 514, 347, 472, 358, 433, 369, 396, 376, 353, 380, 295, 377, 256, 358, 214, 325, 173, 278, 153, 238, 144, 196, 148, 157, 157, 126, 174, 98, 212, 76, 250, 76, 298, 77, 367, 82, 424, 93, 478, 106, 503, 123, 524, 115, 547, 95, 566, 64, 577, 33, 583)

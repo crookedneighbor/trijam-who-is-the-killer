@@ -1,68 +1,110 @@
 [gd_scene format=3 uid="uid://cjofmms5is3km"]
 
 [ext_resource type="Script" uid="uid://xtx1gvwqod86" path="res://scenes/levels/lineup/lineup.gd" id="1_sc4xn"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_4cu1t"]
 [ext_resource type="PackedScene" uid="uid://dyvloqhdegmfj" path="res://scenes/sketchpad/sketchpad.tscn" id="2_qion8"]
+[ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="3_hfcvx"]
 
 [node name="Lineup" type="Node2D" unique_id=968788011]
 script = ExtResource("1_sc4xn")
+
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("2_4cu1t")]
 
 [node name="MainSketchpad" parent="." unique_id=2132401620 instance=ExtResource("2_qion8")]
 offset_left = 33.0
 offset_top = 36.0
 offset_right = 500.0
 offset_bottom = 696.0
+include_portrait = false
 kind = "Sketchpad"
 
-[node name="Face1" parent="." unique_id=512920140 instance=ExtResource("2_qion8")]
+[node name="Description" type="Node2D" parent="." unique_id=1790985556]
+position = Vector2(568, 0)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Description" unique_id=1522043176]
+offset_left = 23.0
+offset_top = 57.0
+offset_right = 673.0
+offset_bottom = 682.0
+theme_override_font_sizes/normal_font_size = 36
+text = "The eyewitness told us
+
+the killer's eyes were like 2 black holes
+underneath some scratchy eyebrows
+
+their nose - cute as a button
+
+the mouth only a slight smile, turned up just slightly, like they had something to hide
+
+"
+
+[node name="DoneDrawingButton" type="Button" parent="Description" unique_id=890013390]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 189.0
+offset_top = 553.0
+offset_right = 434.0
+offset_bottom = 604.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_hfcvx")
+text = "Done Drawing"
+
+[node name="Faces" type="Node2D" parent="." unique_id=2050395292]
+
+[node name="Face1" parent="Faces" unique_id=512920140 instance=ExtResource("2_qion8")]
 offset_left = 526.0
-offset_top = 34.0
+offset_top = -341.0
 offset_right = 993.0
-offset_bottom = 694.0
+offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"
 
-[node name="Face2" parent="." unique_id=1766416423 instance=ExtResource("2_qion8")]
+[node name="Face2" parent="Faces" unique_id=1766416423 instance=ExtResource("2_qion8")]
 offset_left = 776.0
-offset_top = 34.0
+offset_top = -341.0
 offset_right = 1243.0
-offset_bottom = 694.0
+offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"
 
-[node name="Face3" parent="." unique_id=1747125008 instance=ExtResource("2_qion8")]
+[node name="Face3" parent="Faces" unique_id=1747125008 instance=ExtResource("2_qion8")]
 offset_left = 1027.0
-offset_top = 34.0
+offset_top = -341.0
 offset_right = 1494.0
-offset_bottom = 694.0
+offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"
 
-[node name="Face4" parent="." unique_id=1207470780 instance=ExtResource("2_qion8")]
+[node name="Face4" parent="Faces" unique_id=1207470780 instance=ExtResource("2_qion8")]
 offset_left = 526.0
-offset_top = 373.0
+offset_top = 773.0
 offset_right = 993.0
-offset_bottom = 1033.0
+offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"
 
-[node name="Face5" parent="." unique_id=1457905332 instance=ExtResource("2_qion8")]
+[node name="Face5" parent="Faces" unique_id=1457905332 instance=ExtResource("2_qion8")]
 offset_left = 776.0
-offset_top = 373.0
+offset_top = 773.0
 offset_right = 1243.0
-offset_bottom = 1033.0
+offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"
 
-[node name="Face6" parent="." unique_id=1435016014 instance=ExtResource("2_qion8")]
+[node name="Face6" parent="Faces" unique_id=1435016014 instance=ExtResource("2_qion8")]
 offset_left = 1027.0
-offset_top = 373.0
+offset_top = 773.0
 offset_right = 1494.0
-offset_bottom = 1033.0
+offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 kind = "Portrait"

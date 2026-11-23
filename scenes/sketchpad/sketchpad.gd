@@ -77,6 +77,7 @@ func clear_data() -> void:
 
 func update_portrait(_d) -> void:
 	portrait_data.append_array(_d)
+	queue_redraw()
 
 func _input(event: InputEvent) -> void:
 	if kind == "Portrait":

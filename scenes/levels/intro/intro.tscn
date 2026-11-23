@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://bo0n6ff16425k" path="res://scenes/levels/intro/intro.gd" id="1_yn4gp"]
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="2_32kj4"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_fdxju"]
 
 [node name="Intro" type="Node2D" unique_id=968788011]
 script = ExtResource("1_yn4gp")
+
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("2_fdxju")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1402077994]
 

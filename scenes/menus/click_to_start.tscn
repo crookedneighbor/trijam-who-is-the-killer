@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dh1qmsc21ao6m" path="res://scenes/menus/click_to_start.gd" id="1_ul3dl"]
 [ext_resource type="FontFile" uid="uid://x0ht57u1a04e" path="res://assets/fonts/NotJamPlay19/Not Jam Play 23.ttf" id="2_c6fh6"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_ho3l8"]
 
 [node name="ClickToStart" type="Control" unique_id=1323304240]
 layout_mode = 3
@@ -12,14 +13,8 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ul3dl")
 
-[node name="Background" type="ColorRect" parent="." unique_id=691535421]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("2_ho3l8")]
+layout_mode = 0
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1645090271]
 layout_mode = 1

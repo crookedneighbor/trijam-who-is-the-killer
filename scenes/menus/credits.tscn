@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c6rghh3g6kxqi" path="res://scenes/menus/credits.gd" id="1_iiqlc"]
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="2_b2mra"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_yrcfj"]
 [ext_resource type="Script" uid="uid://b1wy1j0imbhdh" path="res://systems/ui/ui_button.gd" id="3_b2mra"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iiqlc"]
@@ -91,14 +92,8 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_iiqlc")
 
-[node name="Background" type="ColorRect" parent="." unique_id=1866693363]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0, 0, 0, 1)
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("2_yrcfj")]
+layout_mode = 0
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1891438987]
 layout_mode = 1
