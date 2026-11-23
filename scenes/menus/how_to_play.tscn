@@ -53,8 +53,7 @@ size_flags_vertical = 3
 text = "Move: Mouse
 Draw: Left Click
 Erase: Right Click
-Restart: R
-Pause : ESC, P"
+Restart: R"
 fit_content = true
 
 [node name="BackButton" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1092874677]
