@@ -19,14 +19,14 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 36
 text = "Welcome! You must be
-the Forensic Sketch Artist
+the Forensic Sketch Artist.
+
+There's been a murder and
 We have a lineup of suspects
 in the next room
-BUT BEFORE WE MEET THEM
-We need you to help us
-composite a sketch
-From an eyewitness account
-that I will read to you
+
+We need you to recreate their likeness
+Based on an eyewitness account
 
 Got your sketchpad ready?
 Okay, here we go"

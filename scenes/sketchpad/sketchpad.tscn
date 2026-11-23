@@ -43,6 +43,7 @@ polygon = PackedVector2Array(1, 589, 0, 621, 468, 629, 461, 612, 450, 593, 428, 
 [node name="Button" type="Button" parent="." unique_id=1908131400]
 visible = false
 layout_mode = 0
+offset_top = 140.0
 offset_right = 467.0
 offset_bottom = 656.0
 theme_override_styles/normal = SubResource("StyleBoxEmpty_0vvpj")

@@ -50,8 +50,7 @@ theme_override_constants/separation = 10
 [node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1033050867]
 layout_mode = 2
 size_flags_vertical = 3
-text = "Move: Mouse
-Draw: Left Click
+text = "Draw: Left Click
 Erase: Right Click
 Restart: R"
 fit_content = true

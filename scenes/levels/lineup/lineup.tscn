@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_4cu1t"]
 [ext_resource type="PackedScene" uid="uid://dyvloqhdegmfj" path="res://scenes/sketchpad/sketchpad.tscn" id="2_qion8"]
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="3_hfcvx"]
+[ext_resource type="FontFile" uid="uid://x0ht57u1a04e" path="res://assets/fonts/NotJamPlay19/Not Jam Play 23.ttf" id="5_fjocl"]
 
 [node name="Lineup" type="Node2D" unique_id=968788011]
 script = ExtResource("1_sc4xn")
@@ -24,9 +25,9 @@ position = Vector2(568, 0)
 
 [node name="RichTextLabel" type="RichTextLabel" parent="Description" unique_id=1522043176]
 offset_left = 23.0
-offset_top = 57.0
+offset_top = 59.0
 offset_right = 673.0
-offset_bottom = 682.0
+offset_bottom = 547.0
 theme_override_font_sizes/normal_font_size = 36
 text = "The eyewitness told us
 
@@ -38,6 +39,7 @@ their nose - cute as a button
 the mouth only a slight smile, turned up just slightly, like they had something to hide
 
 "
+vertical_alignment = 1
 
 [node name="DoneDrawingButton" type="Button" parent="Description" unique_id=890013390]
 anchors_preset = 7
@@ -115,3 +117,14 @@ scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
 is_killer = false
 kind = "Portrait"
+
+[node name="Question" type="Label" parent="." unique_id=1270476736]
+modulate = Color(1, 1, 1, 0)
+offset_left = 592.0
+offset_top = 364.0
+offset_right = 1198.0
+offset_bottom = 411.0
+theme_override_fonts/font = ExtResource("5_fjocl")
+theme_override_font_sizes/font_size = 46
+text = "Who is the killer?"
+horizontal_alignment = 1
