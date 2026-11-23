@@ -4,6 +4,20 @@
 [ext_resource type="Texture2D" uid="uid://bmqbfvny0wc0o" path="res://assets/graphics/paper.png" id="2_qm4wf"]
 [ext_resource type="Texture2D" uid="uid://8512ntno1fsg" path="res://assets/graphics/aged 1.png" id="3_0vvpj"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0vvpj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0vvpj"]
+bg_color = Color(0.8509804, 0.72156864, 0.5803922, 0)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.49716127, 0.827623, 0.47719306, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [node name="Sketchpad" type="Control" unique_id=512920140]
 custom_minimum_size = Vector2(467, 660)
 layout_mode = 3
@@ -12,6 +26,7 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_5whhr")
 portrait_color = Color(0.7635294, 0.78117645, 0.79294115, 1)
+is_killer = null
 kind = null
 
 [node name="Canvas" type="Sprite2D" parent="." unique_id=19886681]
@@ -24,3 +39,11 @@ visible = false
 z_index = -1
 texture = ExtResource("3_0vvpj")
 polygon = PackedVector2Array(1, 589, 0, 621, 468, 629, 461, 612, 450, 593, 428, 577, 399, 572, 360, 574, 321, 572, 305, 562, 298, 551, 297, 528, 319, 514, 347, 472, 358, 433, 369, 396, 376, 353, 380, 295, 377, 256, 358, 214, 325, 173, 278, 153, 238, 144, 196, 148, 157, 157, 126, 174, 98, 212, 76, 250, 76, 298, 77, 367, 82, 424, 93, 478, 106, 503, 123, 524, 115, 547, 95, 566, 64, 577, 33, 583)
+
+[node name="Button" type="Button" parent="." unique_id=1908131400]
+visible = false
+layout_mode = 0
+offset_right = 467.0
+offset_bottom = 656.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0vvpj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0vvpj")

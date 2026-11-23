@@ -16,6 +16,7 @@ offset_top = 36.0
 offset_right = 500.0
 offset_bottom = 696.0
 include_portrait = false
+is_killer = false
 kind = "Sketchpad"
 
 [node name="Description" type="Node2D" parent="." unique_id=1790985556]
@@ -62,6 +63,7 @@ offset_right = 993.0
 offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = false
 kind = "Portrait"
 
 [node name="Face2" parent="Faces" unique_id=1766416423 instance=ExtResource("2_qion8")]
@@ -71,6 +73,7 @@ offset_right = 1243.0
 offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = false
 kind = "Portrait"
 
 [node name="Face3" parent="Faces" unique_id=1747125008 instance=ExtResource("2_qion8")]
@@ -80,6 +83,7 @@ offset_right = 1494.0
 offset_bottom = 319.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = false
 kind = "Portrait"
 
 [node name="Face4" parent="Faces" unique_id=1207470780 instance=ExtResource("2_qion8")]
@@ -89,6 +93,7 @@ offset_right = 993.0
 offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = false
 kind = "Portrait"
 
 [node name="Face5" parent="Faces" unique_id=1457905332 instance=ExtResource("2_qion8")]
@@ -98,6 +103,7 @@ offset_right = 1243.0
 offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = true
 kind = "Portrait"
 
 [node name="Face6" parent="Faces" unique_id=1435016014 instance=ExtResource("2_qion8")]
@@ -107,4 +113,5 @@ offset_right = 1494.0
 offset_bottom = 1433.0
 scale = Vector2(0.5, 0.5)
 portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+is_killer = false
 kind = "Portrait"

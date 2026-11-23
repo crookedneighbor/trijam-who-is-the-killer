@@ -4,6 +4,8 @@ class_name Sketchpad extends Control
 
 @onready var canvas: Sprite2D = $Canvas
 @onready var skin: Polygon2D = $Skin
+@onready var button: Button = $Button
+const DENIED = preload("uid://8knmski8en7a")
 
 enum Tool { PENCIL, LINE, ERASER }
 var pencil_color: Color = Color("#36454F")
@@ -12,6 +14,7 @@ var pencil_color: Color = Color("#36454F")
 @export var eraser_size: float = 5.0
 @export var include_portrait: bool = true
 @export var portrait_color: Color = pencil_color.lightened(0.7)
+@export var is_killer: bool = false
 @export_enum("Sketchpad", "Portrait") var kind: String = "Sketchpad"
 
 var drawing: bool = false
@@ -32,6 +35,8 @@ func _ready() -> void:
 	if kind == "Portrait":
 		canvas.visible = false
 		skin.visible = true
+		button.visible = true
+		button.pressed.connect(_choose)
 		
 
 func pick_tool(tool_code: String) -> void:
@@ -190,3 +195,15 @@ func _clean() -> void:
 		return l == current_element or not l[0].is_equal_approx(l[1]))
 	data.strokes = data.strokes.filter(func (l):
 		return l == current_element or true)
+
+func _hover() -> void:
+	AudioManager.play_ui("hover")
+
+func _choose() -> void:
+	if not is_killer:
+		button.disabled = true
+		AudioManager.play_ui("error")
+		return
+	
+	AudioManager.play_ui("click")
+	SceneManager.fade_scene("res://scenes/levels/win/win.tscn", Vector2.UP)

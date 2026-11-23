@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cfipeq8b62v4"]
 
 [ext_resource type="Script" uid="uid://cmvewf1xpysam" path="res://scenes/levels/win/win.gd" id="1_q7xdy"]
+[ext_resource type="PackedScene" uid="uid://b57o4be4m6xy5" path="res://scenes/police_background/police_background.tscn" id="2_kywbh"]
 [ext_resource type="Theme" uid="uid://do4n5hhg5psa5" path="res://systems/ui/panel_container_theme.tres" id="2_q8pwv"]
 [ext_resource type="Script" uid="uid://b1wy1j0imbhdh" path="res://systems/ui/ui_button.gd" id="3_jbcva"]
 
@@ -8,14 +9,7 @@
 layer = 10
 script = ExtResource("1_q7xdy")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1704124222]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-color = Color(0.078431375, 0.050980393, 0.05882353, 1)
+[node name="PoliceBackground" parent="." unique_id=162200401 instance=ExtResource("2_kywbh")]
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=2095356250]
 anchors_preset = 8
@@ -47,7 +41,7 @@ theme_override_constants/separation = 10
 [node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1612967621]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "You Win!"
+text = "You identified the killer!"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1174267689]
