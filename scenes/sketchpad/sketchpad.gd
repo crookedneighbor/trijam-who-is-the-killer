@@ -3,6 +3,7 @@
 class_name Sketchpad extends Control
 
 @onready var canvas: Sprite2D = $Canvas
+@onready var skin: Polygon2D = $Skin
 
 enum Tool { PENCIL, LINE, ERASER }
 var pencil_color: Color = Color("#36454F")
@@ -11,6 +12,7 @@ var pencil_color: Color = Color("#36454F")
 @export var eraser_size: float = 5.0
 @export var include_portrait: bool = true
 @export var portrait_color: Color = pencil_color.lightened(0.7)
+@export_enum("Sketchpad", "Portrait") var kind: String = "Sketchpad"
 
 var drawing: bool = false
 var current_tool: Tool
@@ -27,6 +29,10 @@ var portrait_data: Array = [[[Vector2(118.8251953125,512.264221191406),],[Vector
 func _ready() -> void:
 	pick_tool("PENCIL")
 	pick_color(pencil_color)
+	if kind == "Portrait":
+		canvas.visible = false
+		skin.visible = true
+		
 
 func pick_tool(tool_code: String) -> void:
 	current_tool = Tool.get(tool_code)
@@ -69,7 +75,12 @@ func clear_data() -> void:
 	}
 	queue_redraw()
 
+func update_portrait(_d) -> void:
+	portrait_data.append_array(_d)
+
 func _input(event: InputEvent) -> void:
+	if kind == "Portrait":
+		return
 	var p := get_local_mouse_position()
 	var canvas_size = canvas.get_rect().size
 

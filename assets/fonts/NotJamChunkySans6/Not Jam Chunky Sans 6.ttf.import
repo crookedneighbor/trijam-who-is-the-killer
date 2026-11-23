@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://d3qrgfh4cb6gx"
-path="res://.godot/imported/NotJamFaithless9.ttf-56a652b6fd93d555ffdb676e2e5603d2.fontdata"
+uid="uid://7cnf2ylym5su"
+path="res://.godot/imported/Not Jam Chunky Sans 6.ttf-b9275ccf00eaa60831189c0c2fe237e9.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/NotJamFaithless9/NotJamFaithless9.ttf"
-dest_files=["res://.godot/imported/NotJamFaithless9.ttf-56a652b6fd93d555ffdb676e2e5603d2.fontdata"]
+source_file="res://assets/fonts/NotJamChunkySans6/Not Jam Chunky Sans 6.ttf"
+dest_files=["res://.godot/imported/Not Jam Chunky Sans 6.ttf-b9275ccf00eaa60831189c0c2fe237e9.fontdata"]
 
 [params]
 

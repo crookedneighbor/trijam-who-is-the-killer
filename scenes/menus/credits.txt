@@ -32,7 +32,7 @@ ART
 < Asset Pack Creater Here >
 
 FONTS
-​Faithless 9​ by NotJam
+Chunky Sans​ by NotJam
 Play 19​ by NotJam
 
 UI SOUNDS

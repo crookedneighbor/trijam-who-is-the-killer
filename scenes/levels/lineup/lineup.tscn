@@ -1,33 +1,68 @@
 [gd_scene format=3 uid="uid://cjofmms5is3km"]
 
 [ext_resource type="Script" uid="uid://xtx1gvwqod86" path="res://scenes/levels/lineup/lineup.gd" id="1_sc4xn"]
+[ext_resource type="PackedScene" uid="uid://dyvloqhdegmfj" path="res://scenes/sketchpad/sketchpad.tscn" id="2_qion8"]
 
 [node name="Lineup" type="Node2D" unique_id=968788011]
 script = ExtResource("1_sc4xn")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1402077994]
+[node name="MainSketchpad" parent="." unique_id=2132401620 instance=ExtResource("2_qion8")]
+offset_left = 33.0
+offset_top = 36.0
+offset_right = 500.0
+offset_bottom = 696.0
+kind = "Sketchpad"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=786846920]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -77.0
-offset_top = -33.0
-offset_right = 77.0
-offset_bottom = 33.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Face1" parent="." unique_id=512920140 instance=ExtResource("2_qion8")]
+offset_left = 526.0
+offset_top = 34.0
+offset_right = 993.0
+offset_bottom = 694.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"
 
-[node name="WinButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=953588619]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-text = "Trigger Win"
+[node name="Face2" parent="." unique_id=1766416423 instance=ExtResource("2_qion8")]
+offset_left = 776.0
+offset_top = 34.0
+offset_right = 1243.0
+offset_bottom = 694.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"
 
-[node name="GameOverButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1640084571]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-text = "Trigger Game Over"
+[node name="Face3" parent="." unique_id=1747125008 instance=ExtResource("2_qion8")]
+offset_left = 1027.0
+offset_top = 34.0
+offset_right = 1494.0
+offset_bottom = 694.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"
+
+[node name="Face4" parent="." unique_id=1207470780 instance=ExtResource("2_qion8")]
+offset_left = 526.0
+offset_top = 373.0
+offset_right = 993.0
+offset_bottom = 1033.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"
+
+[node name="Face5" parent="." unique_id=1457905332 instance=ExtResource("2_qion8")]
+offset_left = 776.0
+offset_top = 373.0
+offset_right = 1243.0
+offset_bottom = 1033.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"
+
+[node name="Face6" parent="." unique_id=1435016014 instance=ExtResource("2_qion8")]
+offset_left = 1027.0
+offset_top = 373.0
+offset_right = 1494.0
+offset_bottom = 1033.0
+scale = Vector2(0.5, 0.5)
+portrait_color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+kind = "Portrait"

@@ -11,13 +11,21 @@ width = 467
 height = 660
 
 [node name="Sketchpad" type="Control" unique_id=512920140]
+custom_minimum_size = Vector2(467, 660)
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_5whhr")
+portrait_color = Color(0.7635294, 0.78117645, 0.79294115, 1)
+kind = null
 
 [node name="Canvas" type="Sprite2D" parent="." unique_id=19886681]
 z_index = -1
 texture = SubResource("GradientTexture2D_x5ryl")
 centered = false
+
+[node name="Skin" type="Polygon2D" parent="." unique_id=1039689256]
+visible = false
+z_index = -1
+polygon = PackedVector2Array(1, 589, 0, 621, 468, 629, 461, 612, 450, 593, 428, 577, 399, 572, 360, 574, 321, 572, 305, 562, 298, 551, 297, 528, 319, 514, 347, 472, 358, 433, 369, 396, 376, 353, 380, 295, 377, 256, 358, 214, 325, 173, 278, 153, 238, 144, 196, 148, 157, 157, 126, 174, 98, 212, 76, 250, 76, 298, 77, 367, 82, 424, 93, 478, 106, 503, 123, 524, 115, 547, 95, 566, 64, 577, 33, 583)
