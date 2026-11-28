@@ -8,7 +8,8 @@
 
 
 
-Trijam 399 - Who is the Killer?
+Trijam 399 - Forensic Sketch Artist
+Theme: Who is the Killer?
 ===========================
 
 
@@ -31,6 +32,11 @@ James Firak-Winters
 ART
 Paper Textures by Adonrne Silbey
 Police Station by MtPixls
+
+FACE DESIGNS
+H Barringer
+Blade Barringer
+James Firak-Winters
 
 FONTS
 Chunky Sans​ by NotJam

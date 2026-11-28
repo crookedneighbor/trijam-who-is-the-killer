@@ -44,7 +44,7 @@ theme_override_constants/separation = 15
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_imvie")
 theme_override_font_sizes/font_size = 46
-text = "Who is the Killer?"
+text = "Forensic Sketch Artist"
 horizontal_alignment = 1
 
 [node name="Subtitle" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/Menu" unique_id=1600971276]
